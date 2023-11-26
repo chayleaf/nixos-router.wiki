@@ -18,7 +18,7 @@ boolean
 ` true `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -39,7 +39,7 @@ attribute set of (submodule)
 ` { } `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -60,7 +60,7 @@ null or ((submodule) or string convertible to it)
 ` null `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -76,7 +76,7 @@ Name of the bridge
 string
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -97,7 +97,7 @@ list of (submodule)
 ` [ ] `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -118,7 +118,7 @@ boolean
 ` false `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -134,7 +134,7 @@ VLAN id
 signed integer
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -155,7 +155,7 @@ list of (string or (attribute set))
 ` [ ] `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -176,7 +176,7 @@ submodule
 ` { } `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -202,7 +202,7 @@ boolean
 ` true `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -223,7 +223,38 @@ strings concatenated with “\\n”
 ` "" `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
+
+
+
+## router\.interfaces\.\<name>\.extraInitCommands
+
+
+
+Extra commands for interface initialization to be executed before bridge/address configuration\.
+
+
+
+*Type:*
+strings concatenated with “\\n”
+
+
+
+*Default:*
+` "" `
+
+
+
+*Example:*
+
+```
+''
+  ${pkgs.ethtool}/bin/ethtool --offload eth0 tso off
+''
+```
+
+*Declared by:*
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -244,7 +275,7 @@ submodule
 ` { } `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -270,7 +301,7 @@ boolean
 ` true `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -291,7 +322,7 @@ attribute set
 ` { } `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -312,7 +343,7 @@ submodule
 ` { } `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -338,7 +369,7 @@ boolean
 ` true `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -359,7 +390,7 @@ list of (submodule)
 ` [ ] `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -375,7 +406,7 @@ IPv4 address
 string matching the pattern ((25\[0-5]|(2\[0-4]|10|1?\[1-9])?\[0-9])\\\.){3}(25\[0-5]|(2\[0-4]|10|1?\[1-9])?\[0-9])
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -396,7 +427,7 @@ null or boolean
 ` null `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -417,7 +448,7 @@ list of string
 ` [ ] `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -438,7 +469,7 @@ null or (list of string)
 ` null `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -482,7 +513,7 @@ JSON value
 ```
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -498,7 +529,7 @@ IPv4 prefix length
 signed integer
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -519,7 +550,7 @@ submodule
 ` { } `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -545,7 +576,7 @@ boolean
 ` true `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -566,7 +597,7 @@ null or path
 ` null `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -587,7 +618,7 @@ list of string
 ` [ ] `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -608,7 +639,7 @@ JSON value
 ` { } `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -629,7 +660,7 @@ list of (submodule)
 ` [ ] `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -645,7 +676,7 @@ Route args, i\.e\. everything after “ip route add”
 string or list of anything
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -666,7 +697,7 @@ null or signed integer
 ` null `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -687,7 +718,7 @@ submodule
 ` { } `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -713,7 +744,7 @@ boolean
 ` true `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -734,7 +765,7 @@ list of (submodule)
 ` [ ] `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -750,7 +781,7 @@ IPv6 address
 string matching the pattern (\[1-9a-f]\[0-9a-f]{0,3}:|0:){7}(:|(\[1-9a-f]\[0-9a-f]{0,3}|0))|(\[1-9a-f]\[0-9a-f]{0,3}:|0:){6}:(\[1-9a-f]\[0-9a-f]{0,3}|0)?|(\[1-9a-f]\[0-9a-f]{0,3}:|0:){5}(:|(:\[1-9a-f]\[0-9a-f]{0,3}|:0){1,2})|(\[1-9a-f]\[0-9a-f]{0,3}:|0:){4}(:|(:\[1-9a-f]\[0-9a-f]{0,3}|:0){1,3})|(\[1-9a-f]\[0-9a-f]{0,3}:|0:){3}(:|(:\[1-9a-f]\[0-9a-f]{0,3}|:0){1,4})|(\[1-9a-f]\[0-9a-f]{0,3}:|0:){2}(:|(:\[1-9a-f]\[0-9a-f]{0,3}|:0){1,5})|(\[1-9a-f]\[0-9a-f]{0,3}|0):(:|(:\[1-9a-f]\[0-9a-f]{0,3}|:0){1,6})|:(:|(:\[1-9a-f]\[0-9a-f]{0,3}|:0){1,7})
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -771,7 +802,7 @@ null or boolean
 ` null `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -803,7 +834,7 @@ TOML value
 ```
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -824,7 +855,7 @@ list of (string or (submodule))
 ` [ ] `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -845,7 +876,7 @@ list of (string matching the pattern (\[1-9a-f]\[0-9a-f]{0,3}:|0:){7}(:|(\[1-9a-
 ` [ ] `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -889,7 +920,7 @@ JSON value
 ```
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -905,7 +936,7 @@ IPv6 prefix length
 signed integer
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -938,7 +969,7 @@ attribute set of (boolean or string or signed integer)
 ```
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -959,7 +990,7 @@ submodule
 ` { } `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -985,7 +1016,7 @@ boolean
 ` true `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1006,7 +1037,7 @@ null or path
 ` null `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1027,7 +1058,7 @@ TOML value
 ` { } `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1061,7 +1092,7 @@ TOML value
 ```
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1082,7 +1113,7 @@ submodule
 ` { } `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1108,7 +1139,7 @@ boolean
 ` true `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1129,7 +1160,7 @@ null or path
 ` null `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1150,7 +1181,7 @@ list of string
 ` [ ] `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1171,7 +1202,7 @@ JSON value
 ` { } `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1192,7 +1223,7 @@ submodule
 ` { } `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1218,7 +1249,7 @@ boolean
 ` true `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1249,7 +1280,7 @@ attribute set of (boolean or string or signed integer)
 ```
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1270,7 +1301,7 @@ list of (submodule)
 ` [ ] `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1286,7 +1317,7 @@ Route args, i\.e\. everything after “ip route add”
 string or list of anything
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1307,7 +1338,7 @@ null or string
 ` null `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1328,7 +1359,7 @@ attribute set
 ` { } `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1349,7 +1380,7 @@ attribute set
 ` { } `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1365,7 +1396,7 @@ Network namespace config (default = default namespace)
 attribute set of (submodule)
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1386,7 +1417,7 @@ strings concatenated with “\\n”
 ` "" `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1407,7 +1438,7 @@ strings concatenated with “\\n”
 ` "" `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1428,7 +1459,7 @@ submodule
 ` { } `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1449,7 +1480,7 @@ null or path
 ` null `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1470,7 +1501,7 @@ null or JSON value
 ` null `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1491,7 +1522,7 @@ null or path
 ` null `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1512,7 +1543,7 @@ null or JSON value
 ` null `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1533,7 +1564,7 @@ null or path
 ` null `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1554,7 +1585,7 @@ null or strings concatenated with “\\n”
 ` null `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1575,7 +1606,7 @@ null or path
 ` null `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1596,7 +1627,7 @@ null or strings concatenated with “\\n”
 ` null `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1617,7 +1648,7 @@ list of (submodule)
 ` [ ] `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1633,7 +1664,7 @@ Rule args, i\.e\. everything after “ip rule add”
 string or list of anything
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1649,7 +1680,7 @@ Whether this rule is ipv6
 boolean
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1670,7 +1701,7 @@ attribute set of (submodule)
 ` { } `
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
 
@@ -1686,6 +1717,6 @@ Name of veth peer (the second veth device created at the same time)
 unspecified value
 
 *Declared by:*
- - [default\.nix](https://github.com/chayleaf/nixos-router/blob/e91a680d9e643208d818aafd15523ce2e387be2d/default.nix)
+ - [default\.nix](https://github.com/chayleaf/nixos-router/blob/c69ede702d9e8d367cc45cc8869f549eccc90ea1/default.nix)
 
 
